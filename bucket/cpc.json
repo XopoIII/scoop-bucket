@@ -1,12 +1,12 @@
 {
-  "version": "0.28.0",
+  "version": "0.29.0",
   "description": "Command-line interface for the Chipacabra software updater",
   "homepage": "https://github.com/Xopoiii/Chipacabra",
   "license": "MIT OR Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Xopoiii/Chipacabra/releases/download/v0.28.0/cpc-x86_64-pc-windows-msvc.zip",
-      "hash": "4104381c6317c99f250044687fd34a1ec66326c66a70b104705832a93933fab5",
+      "url": "https://github.com/Xopoiii/Chipacabra/releases/download/v0.29.0/cpc-x86_64-pc-windows-msvc.zip",
+      "hash": "0ea79314c40c8510b7fe3d516124da581f8bb96cc41124629e57e449945a6da9",
       "bin": "cpc.exe"
     }
   },
